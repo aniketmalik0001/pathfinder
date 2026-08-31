@@ -1,0 +1,37 @@
+PATHFINDER ARCHITECTURE
+
+                 +----------------------+
+                 |   Browser / UI       |
+                 | HTML CSS JavaScript  |
+                 +----------+-----------+
+                            |
+                            | REST / JSON
+                            v
+                 +----------------------+
+                 | Spring Boot API      |
+                 | PageController       |
+                 | ApiController        |
+                 +----------+-----------+
+                            |
+                            v
+                 +----------------------+
+                 | Recommendation      |
+                 | Service              |
+                 | - profile matching   |
+                 | - goal overlap       |
+                 | - level fit          |
+                 | - prerequisite logic |
+                 | - ranking            |
+                 +----------+-----------+
+                            |
+                 +----------+-----------+
+                 |                      |
+                 v                      v
+        +----------------+     +-------------------+
+        | Learner Profile|     | Resource Catalog  |
+        | goal, level,   |     | courses, projects |
+        | interests, etc |     | tags, milestones  |
+        +----------------+     +-------------------+
+
+Future:
+LLM + Embeddings + Vector DB + persistent user database
